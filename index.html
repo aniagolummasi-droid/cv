@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Merry Christmas</title>
+    <link rel="stylesheet" href="mma.css">
+</head>
+<body>
+    <div class="board" onclick="showFlower()">Merry Christmas 🎄</div>
+
+    <div id="flower">🎉 Congratulations! 🌸🌺🌼</div>
+
+    <button class="btn" onclick="moreInfo()">MyCv</button>
+
+    <script>
+        function showFlower() {
+            document.getElementById('flower').style.display = 'block';
+        }
+
+        function moreInfo() {
+            window.location.href = 'cv.html';
+        }
+    </script>
+</body>
+</html>
